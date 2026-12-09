@@ -1,0 +1,265 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f8f6;
+    color: #26352e;
+    line-height: 1.6;
+}
+
+header {
+    background: #26352e;
+    color: #f5f8f6;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header h1 {
+    font-size: 27px;
+}
+
+nav{
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+ 
+nav a:hover{
+    color: #f4c95d;
+}
+
+.hero {
+    min-height: 420px;
+    padding: 110px 8%;
+    background: linear-gradient(120deg, #123c2b, #28734d);
+    color: white;
+}
+
+.hero h2 {
+    font-size: 42px;
+    max-width: 650px;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+.hero p {
+    max-width: 600px;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.button {
+    display: inline-block;
+    background: #f4c95d;
+    color: #183b2c;
+    padding: 13px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #e6b83e;
+}
+
+section {
+    padding: 65px 8%;
+}
+
+section h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+    color: #123c2b;
+}
+
+footer {
+    background: #123c2b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        text-align: flex-start;
+    }
+
+    .hero {
+        padding: 75px 8%;
+    }
+
+    .hero h2 {
+        font-size: 32px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+}
+
+.destinations-section {
+    padding: 75px 8%;
+    background: #f5f8f6;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.eyebrow {
+    color: #b18422;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+
+}
+
+.section-heading h2 {
+    font-size: 36px;
+    margin-top: 10px 0;
+}
+
+.section-heading p {
+    color: #64736b;
+}
+
+.destination-controls {
+    display: flex;
+    gap: 15px;
+    margin: 30px 0;
+
+}
+
+.destination-controls input,
+.destination-controls select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.destination-controls input
+ {
+    flex: 1;
+}
+
+.destination-controls select {
+    min-width: 210px;
+}
+
+.destination-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.destination-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+
+}
+
+.destination-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.destination-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.region-label {
+    color:#28734d;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.card-content h3 {
+    margin: 9px 0;
+    color: #123c2b;
+    font-size: 21px;
+}
+
+.card-content p {
+    color:#64736b;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.card-content details {
+    color:#28734d;
+    font-size: 14px;
+    cursor: pointer;
+} 
+
+.card-content detail p {
+    margin: 10px 0 0;
+}
+
+.no-results {
+    text-align: center;
+    padding: 30px;
+    color:#64736b;
+}
+
+@media (max-width: 900px) {
+    .destination-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .destination-grid {
+        grid-template-columns: repeat(1, minmax(0, 1fr));
+    }
+
+
+.destination-controls {
+    flex-direction: column;
+}
+
+.destination-controls select {
+    width: 100%;
+}
+
+.section-heading h2 {
+    font-size: 29px;
+}
+
+}
+
+
+
+

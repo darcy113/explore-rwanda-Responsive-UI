@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Explore Rwanda| Discover Rwanda</title>
+    <link rel="stylesheet" href="css/style.css" />        
+  </head>
+  <body>
+    <header>
+        <h1>Explore Rwanda</h1>
+        <nav>
+            
+                <a href="#home">Home</a>
+                <a href="#destinations">Destination</a>
+                <a href="#about">About</a>
+        </nav>
+    </header>
+<main id="home">
+   <section class="hero">
+       <h2>Discover the Beauty of Rwanda. Experience More</h2>
+       <p>Explore beautiful destinations, wildlife, Culture and unforgettable experiences.</p>
+       <a class="button" href="#destinations">Explore Destinations</a>  
+   </section>
+
+   <section id="destinations" class="destinations-section">
+    <div class="section-heading">
+        <span class="eyebrow">EXPLORE THE LAND OF A THOUSAND HILLS</span>
+    <h2>Discover Rwanda</h2>
+    <p>Your journey to Land of Thousand Hills starts here.</p>
+    </div>
+
+<div class="destination-controls">
+    <input
+    type="search"
+    id="searchInput"
+    placeholder="Search destinations..."
+    aria-label="Search destinations"
+    >
+
+    <select id="regionFilter" aria-label="Filter by region">
+        <option value="all">All Regions</option>
+        <option value="Eastern">Eastern Rwanda</option>
+        <option value="Western">Western Rwanda</option>
+        <option value="Northern">Northern Rwanda</option>
+        <option value="Southern">Southern Rwanda</option>
+        <option value="Kigali">Kigali City</option>
+    </select>
+</div>
+
+<div id="destinationGrid" class="destination-grid"></div>
+
+<p id="noResults" class="no-results" hidden>
+    No destinations found. Try another search or region.
+</p>
+   </section>
+
+   <section id="about">
+    <h2>About Rwanda</h2>
+    <p>Helping visitors discover the wonders of Rwanda through immersive experiences and sustainable tourism.</p>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 Explore Rwanda. All rights reserved.</p>
+</footer>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>
